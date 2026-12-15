@@ -1,0 +1,1 @@
+Build the best spot the difference game for the make.fun bounty: original, complete, static files under game/, screenshots showing two near-identical pictures side by side with markers on found differences, several still unfound, and a counter of how many remain.
